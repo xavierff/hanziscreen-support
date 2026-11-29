@@ -1,0 +1,159 @@
+{
+  "verified_wib": "2026-11-29T17:10:00.247378+07:00",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "canonical_from": "2026-11-30",
+  "shorts_policy": {
+    "daily_slots_wib": [
+      "18:00"
+    ],
+    "retired_slot": "20:00",
+    "provider": "Buffer automatic; native only if needed and duplicate-safe",
+    "source_rule": "One identical approved upstream master intended for next calendar day; never a second render or duplicate SHA."
+  },
+  "long_policy": {
+    "minutes": [
+      3,
+      5
+    ],
+    "slot_wib": "10:00",
+    "next_releases": [
+      "2026-12-01",
+      "2026-12-04",
+      "2026-12-07"
+    ],
+    "next_preparation_deadline": "2026-11-30 17:00"
+  },
+  "releases": [
+    {
+      "date_time_wib": "2026-11-27 18:00",
+      "lesson": "Lift",
+      "sha256": "c4bfa50666d8c6f509fc67722937d249bdbd579f4a26399073586d2c4d9a217c",
+      "status": "PUBLISHED",
+      "provider": "Buffer Sent + native Studio Public",
+      "reservation_id": "6b0956efeab160066433b6be",
+      "video_id": "3bdKWuY9fQg",
+      "permalink": "https://www.youtube.com/shorts/3bdKWuY9fQg"
+    },
+    {
+      "date_time_wib": "2026-11-27 20:00",
+      "lesson": "Bags",
+      "sha256": "cf737e26c54e22d1be54178468e420bc973dc9a93e842b08e925631bd6b55513",
+      "status": "PUBLISHED",
+      "provider": "Native Studio Public + Buffer imported native Sent",
+      "video_id": "RPVgqxrRpWY",
+      "permalink": "https://www.youtube.com/shorts/RPVgqxrRpWY"
+    },
+    {
+      "date_time_wib": "2026-11-28 10:00",
+      "lesson": "Six Bags and a Closing Lift",
+      "sha256": "5e446406e16fa3857d41781659951cd61b0f6db1a52841041830c7fe81e0bccf",
+      "status": "PUBLISHED",
+      "provider": "Native Studio Public + public page + Buffer imported native Sent10:00",
+      "video_id": "Xq3ySKSaMpA",
+      "permalink": "https://www.youtube.com/watch?v=Xq3ySKSaMpA",
+      "social_champ_note": "Current Sent UI returned no recent row despite public native confirmation. Native/public proof takes precedence; never reupload."
+    },
+    {
+      "date_time_wib": "2026-11-28 18:00",
+      "status": "MISSED",
+      "provider": "Buffer and native Studio",
+      "reservation_id": null,
+      "failure_cause": "No due job/public/pending entry found. Prior run no_update did not establish a reservation. No matching new provider terminal error; precise execution cause unknown.",
+      "action": "No automatic off-schedule backfill or known-bad resurrection."
+    },
+    {
+      "date_time_wib": "2026-11-28 20:00",
+      "status": "MISSED",
+      "provider": "Native Studio and Buffer",
+      "reservation_id": null,
+      "failure_cause": "No public/private/scheduled/processing matching Short; no matching provider error. Prior no_update not publication."
+    },
+    {
+      "date_time_wib": "2026-11-29 18:00",
+      "lesson": "I blamed the lamp",
+      "sha256": "525d4f0429e645bbfc8b49158941c5524cc86a0a2c4515873d5407c1522a6c56",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "reservation_id": "6b0bf95df651b3e7915a491f",
+      "source_library": "libfile_be06a2386ca481919144f6c6733a0b37",
+      "automatic": true,
+      "permalink": null
+    },
+    {
+      "date_time_wib": "2026-11-29 20:00",
+      "lesson": "Fresh tea. Bare hands.",
+      "sha256": "7a836a48a2df5420dcb565fcb96f7f923ba5f8148894a37c52708df48decac70",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Native Studio",
+      "video_id": "zeQBUnCKmIc",
+      "reservation_link": "https://youtube.com/shorts/zeQBUnCKmIc?feature=share",
+      "source_library": "libfile_22c87f58f0fc81919a33ee036d61d44c",
+      "automatic": true,
+      "public_permalink": null,
+      "confirmation": "Will be set to public November29,2026 at8:00PM; GMT+0700; copyright No issues found."
+    },
+    {
+      "date_time_wib": "2026-11-30 18:00",
+      "lesson_id": "hanzi-20261130-taxi-stop",
+      "lesson": "My cafe. Still moving.",
+      "sha256": "d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "reservation_id": "6b0bf916f651b3e7915a3c09",
+      "automatic": true,
+      "source_library": "libfile_2abca376c108819186f2a410eed4674d",
+      "permalink": null
+    },
+    {
+      "date_time_wib": "2026-11-30 20:00",
+      "status": "RETIRED_NOT_A_GAP",
+      "reservation_id": null
+    },
+    {
+      "date_time_wib": "2026-12-01 10:00",
+      "status": "UNRESERVED",
+      "failure_cause": "No completed expanded long master/reservation yet; prepare onNov30 with the approved related daily source, additional dialogue and phrase-specific QA. Not due today."
+    },
+    {
+      "date_time_wib": "2026-12-01 18:00",
+      "status": "UNRESERVED",
+      "failure_cause": "Next distinct source is due from existingNov30 16:00 upstream handoff; no second daily master required."
+    }
+  ],
+  "quality": {
+    "validator_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "validator_exit_code": 0,
+    "exact_hashes_verified": true,
+    "semantic_consistency_verified": true,
+    "mandarin_voice": "Kokoro zf_xiaoyi speed1.0 zh-CN",
+    "review_scope": "Inherited source phrase-specific Hanzi/pinyin/English/tone/phoneme mapping, generated voice SHA and measured waveform alignment; existing owner-approved preset. Opening/teaching/final frames inspected. No human/native acoustic listening claimed.",
+    "rights": "Owner-controlled original scenes/music and authentic app screenshot; licensed Kokoro/fonts; source licensing inherited.",
+    "disclosure": "Buffer AI-generated checked; nativeYesAIused; synthetic narration disclosed in descriptions.",
+    "short_rerenders": 0
+  },
+  "protected": {
+    "buffer_recalled_draft": "6b040f5c67b7fae799bc974b unchanged held",
+    "old_public_for_owner_review": "-NcHReBrd8Q alreadyPublic sinceNov26; no edit/delete/release this run",
+    "old_failed_buffer_ids": [
+      "6afc264ebe53fda2e8f0153b",
+      "6afecb209c17d7da19652f01"
+    ],
+    "old_failed_error": "The daily posting limit for this channel has been reached!",
+    "new_failure_retry_count": 0
+  },
+  "coverage": {
+    "next24h_expected": 2,
+    "next24h_confirmed_auto_scheduled": 2,
+    "next48h_expected": 4,
+    "next48h_confirmed_auto_scheduled": 3,
+    "first_uncovered": "2026-12-01 10:00 WIB long",
+    "note": "Nov29/30 long off-days intentional. No future20:00 Short due fromNov30. All new reservations are scheduled, not yetpublic."
+  },
+  "creative_review": {
+    "experiment": "Immediate visible action/constraint with matching phrase payoff",
+    "available_metrics": "Studio list showed priorLift58views, Bags51views; no retention/CTR/saves/shares evidence in this boundedcheck.",
+    "conclusion": "Views alone insufficient to judge retention improvement; no growth or acoustic claims, no extra analytics browsing."
+  },
+  "resume": "Next existingNov30 preflight: verify dueShorts public/pending once, preserve today reservations, obtain one new daily source forDec1 18:00, finish substantiveDec1 long and reserve10:00. Do not duplicate any hash, backfillNov28, render a second Short, or make an off-daylong."
+}
