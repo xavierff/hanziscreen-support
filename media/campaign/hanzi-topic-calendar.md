@@ -561,3 +561,22 @@ Durable release/master/QA/source archive: **libfile_163833dfa2688191a179fc05c6af
 Upcoming coverage at verification: **next24h 3/3 AUTO-SCHEDULED; next48h 3/5**, no due new public release claimed. **Earliest gap Nov28 18:00, then20:00**: needs two further distinct new certified masters in next upstream16:00 handoff. Never repost tonight's pair. Next regular Nov28 17:00 run should reconcile due public results and refill those slots once source arrives. Nov29/30 are intentional long off-days; next allowed long Dec1, production Nov30.
 
 Reconciliation exception for owner review: formerly held private **-NcHReBrd8Q was already PUBLIC dated Nov26** in live Studio and Buffer imported native Sent19:28. This run did not release, edit or delete it. Nov26 lunchbox is PUBLIC KLdmNFV0adQ, Buffer Sent18:00. Recalled Buffer draft6b040f5c67b7fae799bc974b untouched; old Nov19/21 quota failures preserved without retry.
+
+
+## Nov29 2026 — canonical Nov30 transition and actual YouTube reconciliation
+
+Highest-priority cadence effective Nov30: **ONE unique original Short daily18:00 WIB only**, preferably Buffer automatic, byte-identical upstream16:00 master for the intended next-day release. **20:00 retired fromNov30**, no second master or render required. Long remains3–5min every3days10:00, nextDec1/4/7. No automation settings or other brand accounts changed.
+
+Live exact channel UCnTFHhzyCoiSaDSfdGKFx5g confirmed. Nov28 long **PUBLISHED**, native Public3:40 and public page https://www.youtube.com/watch?v=Xq3ySKSaMpA ; Buffer imported nativeSentNov28 10:00. PriorNov27 Shorts are PUBLIC: Lift3bdKWuY9fQg, BagsRPVgqxrRpWY. **Nov28 18:00/20:00 were MISSED**: no corresponding public/private/scheduled/processing upload, no new provider failed job. Previous no_update was not a reservation. Exact execution cause beyond missing reservation is unknown. No retrospective backfill, duplicate or recalled-master release performed.
+
+After source/hash/channel dedupe and inherited/source-validator QA:
+- **Nov29 18:00 Lamp AUTO-SCHEDULED** Buffer **6b0bf95df651b3e7915a491f**. SHA525d4f0429e645bbfc8b49158941c5524cc86a0a2c4515873d5407c1522a6c56. Source libfile_be06a2386ca481919144f6c6733a0b37.
+- **Nov29 20:00 Tea AUTO-SCHEDULED** native **zeQBUnCKmIc**; confirmation will set publicNovember29 8:00PM GMT+0700, copyrightNoissues. Reservation link https://youtube.com/shorts/zeQBUnCKmIc?feature=share . SHA7a836a48a2df5420dcb565fcb96f7f923ba5f8148894a37c52708df48decac70. Source libfile_22c87f58f0fc81919a33ee036d61d44c.
+- **Nov30 18:00 Taxi AUTO-SCHEDULED** Buffer **6b0bf916f651b3e7915a3c09**, Short/Automatic/Public/Education/general audience/AI-generated. SHA**d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba**, lessonhanzi-20261130-taxi-stop, source libfile_2abca376c108819186f2a410eed4674d and upstreamhandoff libfile_e2e8a17adae4819183d09e35dba8374f.
+- **Nov30 20:00 retired, NOT A GAP**; no existing future duplicate20:00 job found or canceled.
+
+All three exact original masters passed current validator9c5f0d21c1766304571f60e9122720a6586bb775 exit0; opening/teaching/finalframes and canonicalHanzi/pinyin/English reviewed. Owner-approved Kokorozf_xiaoyi speed1.0 zh-CN and generatedphrasefile/hash/tone/phoneme mapping inherited; no fresh human/native acoustic listening claimed. No Short rerender, newpaidservice or extra task. Buffer one routineShort per date18:00; no successfulBufferShort in prior24h at preflight; importednative long doesn't count towardBuffer source quota.
+
+Next24h **2/2 scheduled**, next48h **3/4 scheduled**. **Earliest future uncovered: Dec1 10:00 long**, outline prepared but no expanded master/reservation yet; next existingNov30 production must complete dialogue/narration/visualQA/export andSocialChamp reservation. Source available, no owner reupload required. Dec1 18:00Short awaits ONE next distinct upstream daily sourceNov30 16:00; no second-source demand. Nov29/30 intentional long off-days.
+
+Durable detailed ledger: media/youtube/2026-11-29-release-ledger.json (commit68bb95f53593584d1d4f2d58a1e03008204911ff). Dec1 lesson outline, explicitlyNOTRENDERED/NOTRESERVED: media/youtube/2026-12-01-long-preparation.md (commit453576a9cb18e2b12ad02ecf67dd2217ac483ae8). OldBufferquota failuresNov19/21 and recalleddraft6b040f5c67b7fae799bc974b untouched. Previouslyheld-NcHReBrd8Q remains alreadypublic forownerreview, not deleted or releasedthisrun. Listview counts alone do not establish retention improvement; no metrics or listening invented.
