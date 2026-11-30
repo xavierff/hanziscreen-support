@@ -1,5 +1,5 @@
 {
-  "checked_wib": "2026-11-30 17:08 WIB",
+  "checked_wib": "2026-11-30 17:20 WIB",
   "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
   "cadence": {
     "shorts": "One daily 18:00 WIB; 20:00 retired from Nov30",
@@ -54,10 +54,30 @@
     },
     {
       "wib": "2026-12-01 10:00",
-      "status": "IN_PRODUCTION_NOT_RESERVED",
+      "status": "AUTO_SCHEDULED",
       "lesson_id": "hanzi-20261201-taxi-expanded",
       "source_sha256": "d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba",
-      "blocker": "Expanded narration/art/export/QA and SocialChamp reservation in progress"
+      "provider": "Social Champ",
+      "automatic": true,
+      "id": null,
+      "id_availability": "Stable post/video ID not exposed by rendered queue UI; do not invent.",
+      "provider_time_utc": "2026-12-01 03:00",
+      "sha256": "3efb9ac521a17caf75f8a6a22458c4818c710cf9eadcba0887ff37a81fbeecb7",
+      "title": "Don't Miss Your Taxi Stop — Say 请在这里停车 in Mandarin",
+      "duration_seconds": 204.021,
+      "source_bundle": "libfile_78d631bc084481918ef53d366561b679",
+      "evidence": "One Schedule submission. Fresh Future queue exact Hanzi on Screen card: Scheduled for Dec1,2026 at3:00AM workspaceUTC+00; matching description and custom MY STOP thumbnail. Video/Public/Education, English SRT accepted; no draft/pending/public claim.",
+      "qa": {
+        "full_decode": "PASS",
+        "dimensions": "1280x720",
+        "peak_dbfs": -2.258305072784424,
+        "mandarin_voice": "zf_xiaoyi speed1.0",
+        "actual_phrase_tone_transcript_sha_checks": "PASS with separate canonical PCM copies",
+        "subjective_listening_performed": false,
+        "lower_third_previews": "PASS opening/mid/two-line/pinyin/end plus exported frames",
+        "template_version": "2026-11-30.1",
+        "template_commit": "8d49b2157fff9b379943c8fc5062b8ea2817c456"
+      }
     },
     {
       "wib": "2026-12-01 18:00",
@@ -90,9 +110,36 @@
   },
   "weekly_summary": [
     "Nov26 lunchbox and Nov27 Lift/Bags public verified in prior ledger; Nov28 long public, both Shorts missed.",
-    "Nov29 Lamp/Tea now confirmed public; Nov30 Taxi18 and Dec1 Lunch18 reserved. No20 slot fromNov30.",
+    "Nov29 Lamp/Tea now confirmed public; Nov30 Taxi18, Dec1 long10 and Lunch18 provider auto-scheduled. No20 slot fromNov30.",
     "Action-first creative test continues; saved/public counts do not establish retention/saves/shares improvement. Suitable comparative metrics unavailable; no lift claimed."
   ],
-  "first_uncovered": "2026-12-01 10:00 WIB long in production",
-  "voice_scope": "No subjective/human acoustic listening claimed."
+  "first_uncovered": "2026-12-02 18:00 WIB Short — next distinct approved upstream daily master, expected Dec1 16:00 handoff; not yet reserved",
+  "voice_scope": "No subjective/human acoustic listening claimed.",
+  "coverage": {
+    "next24h": {
+      "auto_scheduled": 2,
+      "required": 2
+    },
+    "next48h": {
+      "auto_scheduled": 3,
+      "required": 3
+    },
+    "next72h": {
+      "auto_scheduled": 3,
+      "required": 4
+    },
+    "no_long_days": [
+      "2026-11-30",
+      "2026-12-02",
+      "2026-12-03"
+    ],
+    "next_long_after_Dec1": "2026-12-04 10:00 WIB; prepareDec3"
+  },
+  "production_archive": {
+    "library_file_id": "libfile_78d631bc084481918ef53d366561b679",
+    "file_id": "file_00000000ab4881f6afa4f1d7ad159bc5",
+    "name": "Hanzi_Dec01_Taxi_Long_Source_and_QA.zip",
+    "size_bytes": 35303273,
+    "contains": "Original long MP4, scene/source code, template/tests, canonical narration+hashes, measured SRT, QA, preview/export frame evidence, thumbnail and inputTaxi assets/licenses. ArchivePREPARED label predates provider submission; this live ledger supersedes publication status."
+  }
 }
