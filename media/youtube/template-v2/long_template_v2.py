@@ -1,10 +1,10 @@
-"""Hanzi long-video export policy and caption compositor, version 2026-11-27.1."""
+"""Hanzi long-video export policy and caption compositor, version 2026-11-30.1."""
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from pathlib import Path
 import math
 
-VERSION = "2026-11-27.1"
+VERSION = "2026-11-30.1"
 CHANNEL_ID = "UCnTFHhzyCoiSaDSfdGKFx5g"
 ANCHOR = date(2026, 11, 22)
 
@@ -61,7 +61,10 @@ def intersects(a, b):
 
 def caption_pages(text, start, end, font, width):
     lines = wrap_text(text, font, width)
-    chunks = [lines[i:i + 2] for i in range(0, len(lines), 2)]
+    # Keep a short final line with its preceding line. Three-line sentences
+    # should not flash an orphaned last word on a separate caption page.
+    first = 1 if len(lines) > 2 and len(lines) % 2 else 0
+    chunks = ([lines[:1]] if first else []) + [lines[i:i + 2] for i in range(first, len(lines), 2)]
     weights = [sum(len(line) for line in chunk) for chunk in chunks]
     total, cursor, pages = sum(weights), start, []
     for i, (chunk, weight) in enumerate(zip(chunks, weights)):
@@ -115,7 +118,8 @@ def compose(scene, time, art, gloss, font_path, assets_dir):
     width, height = image.size
     # The legacy artwork used only the upper 550 rows of a 720 canvas.
     # Reframe the visual layer to use the canvas without adding footer padding.
-    image = image.resize((width, round(height * 1.12))).crop((0, 0, width, height))
+    if not scene.get("native_landscape", False):
+        image = image.resize((width, round(height * 1.12))).crop((0, 0, width, height))
     if scene["scene"] == "end" and scene.get("show_app", False):
         for filename, x in (("owner_lock_screen_no_spice.jpeg", .02),
                             ("owner_ending_poster.jpeg", .85)):
@@ -158,3 +162,4 @@ def make_thumbnail(scene_image, font_path, words, crop_box):
     draw.text((640, 610), words, font=font, anchor="mm", fill="#ffdf65",
               stroke_width=7, stroke_fill="#041329")
     return image
+
