@@ -1,0 +1,98 @@
+{
+  "checked_wib": "2026-11-30 17:08 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "cadence": {
+    "shorts": "One daily 18:00 WIB; 20:00 retired from Nov30",
+    "long": "3–5min every three calendar days 10:00 WIB, Dec1/4/7",
+    "work": "Existing daily17:00 unchanged"
+  },
+  "slots": [
+    {
+      "wib": "2026-11-28 10:00",
+      "status": "PUBLISHED",
+      "video_id": "Xq3ySKSaMpA",
+      "permalink": "https://www.youtube.com/watch?v=Xq3ySKSaMpA",
+      "sha256": "5e446406e16fa3857d41781659951cd61b0f6db1a52841041830c7fe81e0bccf",
+      "evidence": "Native Studio Public Nov28; SocialChamp Sent row Nov28 03UTC; Buffer imported native Sent10WIB"
+    },
+    {
+      "wib": "2026-11-28 18:00",
+      "status": "MISSED",
+      "cause": "No public/private/processing/scheduled record. Prior no_update did not reserve. Exact underlying execution cause unknown."
+    },
+    {
+      "wib": "2026-11-28 20:00",
+      "status": "MISSED",
+      "cause": "No corresponding upload or reservation; no backfill authorized now."
+    },
+    {
+      "wib": "2026-11-29 18:00",
+      "status": "PUBLISHED",
+      "provider": "Buffer",
+      "id": "6b0bf95df651b3e7915a491f",
+      "video_id": "ouxKqoglhr8",
+      "permalink": "https://www.youtube.com/shorts/ouxKqoglhr8",
+      "sha256": "525d4f0429e645bbfc8b49158941c5524cc86a0a2c4515873d5407c1522a6c56",
+      "evidence": "Buffer Sent; exact Studio Public Nov29; actual public page title matches"
+    },
+    {
+      "wib": "2026-11-29 20:00",
+      "status": "PUBLISHED",
+      "provider": "Native YouTube",
+      "id": "zeQBUnCKmIc",
+      "permalink": "https://www.youtube.com/shorts/zeQBUnCKmIc",
+      "sha256": "7a836a48a2df5420dcb565fcb96f7f923ba5f8148894a37c52708df48decac70",
+      "evidence": "Studio Public Nov29; Buffer native import Sent; actual public page title matches"
+    },
+    {
+      "wib": "2026-11-30 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "id": "6b0bf916f651b3e7915a3c09",
+      "sha256": "d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba",
+      "evidence": "Live exact article scheduledNov30 6PM Asia/Jakarta; protected"
+    },
+    {
+      "wib": "2026-12-01 10:00",
+      "status": "IN_PRODUCTION_NOT_RESERVED",
+      "lesson_id": "hanzi-20261201-taxi-expanded",
+      "source_sha256": "d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba",
+      "blocker": "Expanded narration/art/export/QA and SocialChamp reservation in progress"
+    },
+    {
+      "wib": "2026-12-01 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "id": "6b0d4a00e677b7e9db5c5b13",
+      "automatic": true,
+      "sha256": "01168c6ec6beb849c59d6d089eb4c36fc1ab8a3a0a7d1c2b9dd0d19d17929145",
+      "lesson_id": "hanzi-20261201-lunch-to-go",
+      "source_bundle": "libfile_cb1e73dde4b481918f6f8c5fca4a2c25",
+      "evidence": "Composer Automatic/Public/Education/AI-generated, Dec1 6PM; submittedonce; actualQueuearticle data-post-id and date readback"
+    }
+  ],
+  "protected": {
+    "buffer_draft": "6b040f5c67b7fae799bc974b",
+    "owner_review_already_public": "-NcHReBrd8Q",
+    "past_failures": [
+      {
+        "id": "6afc264ebe53fda2e8f0153b",
+        "wib": "2026-11-19 18:00",
+        "error": "The daily posting limit for this channel has been reached!"
+      },
+      {
+        "id": "6afecb209c17d7da19652f01",
+        "wib": "2026-11-21 18:00",
+        "error": "The daily posting limit for this channel has been reached!"
+      }
+    ],
+    "no_retry": true
+  },
+  "weekly_summary": [
+    "Nov26 lunchbox and Nov27 Lift/Bags public verified in prior ledger; Nov28 long public, both Shorts missed.",
+    "Nov29 Lamp/Tea now confirmed public; Nov30 Taxi18 and Dec1 Lunch18 reserved. No20 slot fromNov30.",
+    "Action-first creative test continues; saved/public counts do not establish retention/saves/shares improvement. Suitable comparative metrics unavailable; no lift claimed."
+  ],
+  "first_uncovered": "2026-12-01 10:00 WIB long in production",
+  "voice_scope": "No subjective/human acoustic listening claimed."
+}
