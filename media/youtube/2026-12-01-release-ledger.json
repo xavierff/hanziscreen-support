@@ -1,0 +1,135 @@
+{
+  "checked_wib": "2026-12-01 17:22 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "cadence": {
+    "short": "One daily18:00 WIB; no20:00 fromNov30",
+    "long": "3–5min10:00 every3calendar days; nextDec4/7; prepareDec3/6only",
+    "work": "Existingdaily17:00 unchanged"
+  },
+  "slots": [
+    {
+      "wib": "2026-11-30 18:00",
+      "actual_sent_wib": "2026-11-30 18:01",
+      "status": "PUBLISHED",
+      "provider": "Buffer",
+      "provider_id": "6b0bf916f651b3e7915a3c09",
+      "video_id": "W8OFD9ithEM",
+      "permalink": "https://www.youtube.com/shorts/W8OFD9ithEM",
+      "sha256": "d0e5bd25fcd703849ba0122fbc49e8f57998200e77cd23b697abc32753ab64ba",
+      "evidence": "Buffer Sent article target18:00/actual18:01; native Shorts Public Nov30; actual public page title matches."
+    },
+    {
+      "wib": "2026-12-01 10:00",
+      "status": "PUBLISHED",
+      "provider": "Social Champ",
+      "provider_id": null,
+      "video_id": "jsyjXJvN5L4",
+      "permalink": "https://www.youtube.com/watch?v=jsyjXJvN5L4",
+      "sha256": "3efb9ac521a17caf75f8a6a22458c4818c710cf9eadcba0887ff37a81fbeecb7",
+      "evidence": "Exact native Videos Public Dec1; public player3:24; Buffer imported native Sent10AM; SocialChamp Sent row03UTC with matching description. StableSCjobID not exposed."
+    },
+    {
+      "wib": "2026-12-01 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b0d4a00e677b7e9db5c5b13",
+      "sha256": "01168c6ec6beb849c59d6d089eb4c36fc1ab8a3a0a7d1c2b9dd0d19d17929145",
+      "lesson_id": "hanzi-20261201-lunch-to-go",
+      "evidence": "LiveQueue exact targetDec1 6PMAsia/Jakarta; original protected. No outro retrofit/edit/cancel/reupload."
+    },
+    {
+      "wib": "2026-12-02 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b0e9f86782ab8f3230a31f4",
+      "automatic": true,
+      "lesson_id": "hanzi-20261202-send-report",
+      "title": "The Meeting Started Without My Report — Learn 请发给我 #Shorts",
+      "sha256": "f109f5b05318aa65b285fea465bbaddffd1479797df9e77c4de73abc95c8e706",
+      "lesson_only_sha256": "fbd32f6fdfc2566b90fb8f788456811309e4685e4520765be6c4211f2701c689",
+      "source_bundle": "libfile_9cbcc5d626ec8191a7471902e58849f5",
+      "master_library_id": "libfile_14d8401e218881918a7f8f0ded82d7d9",
+      "handoff_library_id": "libfile_7e8ac96897d081918bfe40a6a6f2e0c1",
+      "evidence": "One authenticated SchedulePost submission; composerAutomatic,Short,Public,Education,AI-generated; exact Dec2 6PMAsia/Jakarta. Queue briefly stale, refreshedonce without resubmission; savedarticle data-post-id/currentdate readback confirmed."
+    },
+    {
+      "wib": "2026-12-03 18:00",
+      "status": "UNCOVERED",
+      "cause": "Next distinct approved daily upstream master not yet produced/handed off; expected existing Dec2 16:00 source run. No duplicate filler."
+    },
+    {
+      "wib": "2026-12-04 10:00",
+      "status": "NOT_YET_RESERVED",
+      "cause": "Next allowed long, production due existingDec3afternoon only. Dec2/3 intentionalno-longdays, not gaps."
+    }
+  ],
+  "short_qa": {
+    "validator_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "validator_exit_code": 0,
+    "semantic_review": "Meeting starts without learner report; colleague has report, polite request 请发给我 prompts copy transfer. Hanzi/pinyin/English/script and shown resolution match. Corrected gei2wo3 speech vs dictionarygěiwǒ validated in inherited actual XiaoyiPCM/hash/cues.",
+    "mandarin_voice": "Kokoro zf_xiaoyi speed1.0 zh-CN",
+    "subjective_listening_performed": false,
+    "source_rights": "Ownercontrolled original2D/art/music, licensedKokoro/fonts; exact ownerrecorded outro",
+    "final_master_full_decode": "PASS",
+    "dimensions": "1080x1920",
+    "frame_rate": "30/1",
+    "lesson_duration_seconds": 20,
+    "final_duration_seconds": 22,
+    "final_frame_count": 660,
+    "outro": {
+      "library_file_id": "libfile_aaaff9e4b6448191988617cf69edc91f",
+      "file_id": "file_00000000ec608211a14cc7bc4223e601",
+      "sha256": "fd8862724b6aef27c88b3c15488f0521cf3b643d34a40334d90b71ad2cc71f44",
+      "source_sha_and_decode_verified": true,
+      "last60_frames_pixel_identical": true,
+      "append_count": 1,
+      "silent_tail": "Inherited0peak confirmed upstream, no added audio/rerender inYouTube run",
+      "text_review": "Hanzi on Screen / HSK1–3 / FREE FOREVER / hanziscreen.com; no link-in-profile video text, no oldstaticpromo",
+      "preserves_full_lesson": true
+    },
+    "visual_review": "Opening/teaching/finaltakeaway/outro exported panels reviewed; readable LatinASCIIcontraction, correctCJKandtonepinyin; complete20slesson before2soutro",
+    "identical_master_reused": true,
+    "no_append_or_rerender": true,
+    "ai_disclosure": "BufferAI-generated enabled; licensedsyntheticnarration/ownerrecordedappdemo description."
+  },
+  "coverage": {
+    "next24h": {
+      "scheduled": 1,
+      "required": 1
+    },
+    "next48h": {
+      "scheduled": 2,
+      "required": 2
+    },
+    "next72h": {
+      "scheduled": 2,
+      "required": 4
+    }
+  },
+  "first_uncovered": "2026-12-03 18:00 WIB Short",
+  "provider_preflight": {
+    "youtube": "Authenticatedexactchannel; latestPubliclong/Short, no matchingReportpublic/private/scheduled/processing duplicate found",
+    "buffer": "Exactchannel Queue/Sent/Failedread. LastsuccessfulBufferShortNov30 18:01; importedSocialChamp/nativeLongDec1notBufferquota. One routineShortperdate18 preserves spareFree allowance; no capretry.",
+    "social_champ": "ExactHanzi Failednone, Futureempty, Pendingnone, SentDec1long confirmed. No newlongproducedonscheduledoffday."
+  },
+  "protected": {
+    "buffer_draft": "6b040f5c67b7fae799bc974b",
+    "already_public_owner_review": "-NcHReBrd8Q",
+    "old_failed": [
+      {
+        "id": "6afc264ebe53fda2e8f0153b",
+        "error": "The daily posting limit for this channel has been reached!"
+      },
+      {
+        "id": "6afecb209c17d7da19652f01",
+        "error": "The daily posting limit for this channel has been reached!"
+      }
+    ],
+    "no_retry_or_release": true,
+    "nov28_historical_missed_shorts": "Preserved knownMISSED ledger; noauto-backfill"
+  },
+  "upstream_scope_note": "Sourcehand-off latestDec1reports PublerHTTP429/not submittedIGTikTok; doesnotblock independentlyverified YouTubeBuffer. NoPubleraccess/retry/otheraccountchange attempted.",
+  "analytics": "No extraTuesdayanalytics; weeklyexperimentreview lastNov30, no inventedretention/listening.",
+  "task_changes": "None; no newrun/task/paidservice; continualdailywork not disabled."
+}
