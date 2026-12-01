@@ -595,3 +595,18 @@ Actual reusabletemplate **2026-11-30.1**, media/youtube/template-v2/long_templat
 Durable source/master/QAarchive **libfile_78d631bc084481918ef53d366561b679**, Hanzi_Dec01_Taxi_Long_Source_and_QA.zip; detailedproviderledger **media/youtube/2026-11-30-release-ledger.json**. ArchivePREPAREDcheckpointpredatesactualsubmission; ledgeriscurrentpublishingtruth. **Next24h2/2 andnext48h3/3 provider auto-scheduled**, notpublication; next72h3/4. **Firstuncovered Dec2 18:00 Short**, nextuniqueapprovedsource dueexistingDec1 16:00handoff; no secondmaster/20:00slot required. NextlongafterDec1 isDec4,prepareDec3only. Work17:00unchanged, noadditionalruns/automations/paidservices.
 
 Monday known-record recap: Nov26lunchbox andNov27Lift/Bagspublic; Nov28longpublic/twoShortsmissed; Nov29Lamp/Teanowpublic. Oneaction-firstcreativeexperimentcontinues; comparative retention/saves/sharesunavailablefromexistingrecords, no inventedlift or7daypublicationtotal.
+
+
+## Dec1 2026 — actual releases and Dec2 exact website-outro Short
+
+Exact Hanzi channel UCnTFHhzyCoiSaDSfdGKFx5g verified independently inStudio/Buffer/SocialChamp. **Nov30 Taxi Short PUBLIC W8OFD9ithEM** https://www.youtube.com/shorts/W8OFD9ithEM (Buffer6b0bf916f651b3e7915a3c09, Sent18:01WIB). **Dec1 long PUBLIC jsyjXJvN5L4** https://www.youtube.com/watch?v=jsyjXJvN5L4 ; nativePublicDec1, publicplayer3:24, SC Sent03UTC andBufferimportednativeSent10WIB. MasterSHA3efb9ac521a17caf75f8a6a22458c4818c710cf9eadcba0887ff37a81fbeecb7. No repeatlong.
+
+**Dec1 18:00 Lunch AUTO-SCHEDULED** Buffer6b0d4a00e677b7e9db5c5b13 protectedunchanged, SHA01168c6ec6beb849c59d6d089eb4c36fc1ab8a3a0a7d1c2b9dd0d19d17929145. No todayoutroretrofit/cancel/reupload.
+
+**Dec2 18:00 Report AUTO-SCHEDULED Buffer6b0e9f86782ab8f3230a31f4**, exactQueuearticleDec2 6PMAsia/Jakarta afteroneSchedulePost. Automatic/Short/Public/Education/AI-generated. Title: The Meeting Started Without My Report — Learn 请发给我 #Shorts. FINAL22sMP4SHA**f109f5b05318aa65b285fea465bbaddffd1479797df9e77c4de73abc95c8e706**, lesson-onlySHAfbd32f6fdfc2566b90fb8f788456811309e4685e4520765be6c4211f2701c689. Source libfile_9cbcc5d626ec8191a7471902e58849f5; finalMP4 libfile_14d8401e218881918a7f8f0ded82d7d9; handoff libfile_7e8ac96897d081918bfe40a6a6f2e0c1.
+
+Exact requestedownerwebsiteoutro materializedSHA**fd8862724b6aef27c88b3c15488f0521cf3b643d34a40334d90b71ad2cc71f44**; separatefullDecodePASS, noaudio,2.000s. FinalmergedMP4fullDecodePASS,20+2=22s,660frames30fps; **all60finaldecodedframespixel-identical** toownerclip. Opening/teaching/finaltakeaway/outroinspected: completeprompt/meaningwithcorrectLatin/CJKtext; singlewebsite-onlypromoafterlesson, nooldstaticpromo/doubleoutro. Existingvalidator9c5f0d21c1766304571f60e9122720a6586bb775exit0; actualXiaoyiWAV/text/SHAandcorrectedgei2wo3sandhi inherited, no subjective/humanacousticlisteningclaim. Exactupstreambytesuploadedunchanged,noappend/render/secondShort. Originalownerart/music/recordedappdemo andlicensedKokoro/fonts; AIlabelenabled; captionwebsiteCTAappropriateYouTube,no falseclickableShortlinks.
+
+No newerunsubmittedReportduplicatefoundinnativeStudio/Buffer. OnequeueUIrefreshresolvedstalereadbackwithoutresubmission. OldNov19/21quotaerrorsandhelddraft6b040f5c67b7fae799bc974buntouched; public-NcHReBrd8Qownerreview,nottouched. NoPublercrossaccountaccess: upstream429statusdoesnotreplaceYTpreflight.
+
+**Next24h1/1,next48h2/2 AUTO-SCHEDULED; next72h2/4. Firstuncovered Dec3 18:00 Short**, expectsnextdistinctapprovedsourceDec2 16:00. **Nextlong Dec4 10:00, produceDec3afternoononly**; Dec2/3areplannedlongoffdays. No20:00Shortslot/secondmasterdemand. Existing17:00dailyworkunchanged,noadditionalrun/purchase. Detailedhash/providerledger media/youtube/2026-12-01-release-ledger.json.
