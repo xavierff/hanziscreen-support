@@ -1,0 +1,124 @@
+{
+  "verified_wib": "2026-12-02 17:09 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "cadence": {
+    "short": "One daily 18:00 WIB. No 20:00 slot.",
+    "long": "3–5 minutes every three days at10:00 WIB; next Dec4, prepare Dec3.",
+    "work": "Existing daily17:00 unchanged."
+  },
+  "slots": [
+    {
+      "target_wib": "2026-12-01 18:00",
+      "status": "PUBLISHED",
+      "actual_sent_wib": "2026-12-01 18:02",
+      "provider": "Buffer",
+      "provider_id": "6b0d4a00e677b7e9db5c5b13",
+      "video_id": "Nmz4wD6yXd8",
+      "permalink": "https://www.youtube.com/shorts/Nmz4wD6yXd8",
+      "lesson_id": "hanzi-20261201-lunch-to-go",
+      "source_sha256": "01168c6ec6beb849c59d6d089eb4c36fc1ab8a3a0a7d1c2b9dd0d19d17929145",
+      "evidence": "Buffer Sent target18:00/actual18:02, Studio Public Dec1, actual public page title matches."
+    },
+    {
+      "target_wib": "2026-12-02 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b0e9f86782ab8f3230a31f4",
+      "lesson_id": "hanzi-20261202-send-report",
+      "source_sha256": "f109f5b05318aa65b285fea465bbaddffd1479797df9e77c4de73abc95c8e706",
+      "evidence": "Live exact-channel Queue article scheduledDec2 6PM Asia/Jakarta; protected, unchanged."
+    },
+    {
+      "target_wib": "2026-12-03 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b0fee1681deeb42b73a14ce",
+      "automatic": true,
+      "title": "Her Last Bus Is Coming — Say 明天见 Instead of One More Game #Shorts",
+      "lesson_id": "hanzi-20261203-see-you-tomorrow",
+      "source_sha256": "883656cc8016671801b3b0d61a86c42cb813d0308d52176a0efe8872482b28ba",
+      "lesson_only_sha256": "ce6380e507f303c726cf90a2a80e98eb78a5b0f7fa9346eee5abb96c8bb68648",
+      "master_library_file_id": "libfile_0cadcb0c66a481918470878ea2aca7d7",
+      "source_library_file_id": "libfile_eac87a152fe48191b4f6c994b0bc0270",
+      "handoff_library_file_id": "libfile_7620b4d4ad1c819187a3089ea326fb37",
+      "evidence": "One authenticated Schedule Post submission, composer Dec3 6PM Asia/Jakarta / Automatic / Short / Public / Education / AI-generated; exact saved article data-post-id and date verified."
+    },
+    {
+      "target_wib": "2026-12-04 10:00",
+      "status": "NOT_YET_RESERVED",
+      "blocker": "Long production is due in existing Dec3 afternoon run. Finished owned Tomorrow source is available as a related lesson candidate; no long created on Dec2 off-day. Restore source, approved voice caches and reusable long renderer, produce/QA and reserve once tomorrow."
+    },
+    {
+      "target_wib": "2026-12-04 18:00",
+      "status": "UNCOVERED",
+      "blocker": "Next distinct approved upstream daily master expected Dec3 16:00. Do not reuse Report or Tomorrow Short."
+    }
+  ],
+  "qa": {
+    "validator_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "validator_exit_code": 0,
+    "source_rights": "Owner-controlled original Pillow2D art/music, licensed Kokoro/model/voices/fonts; real owner-recorded CTA demo.",
+    "voice": "Kokoro zf_xiaoyi speed1.0 zh-CN; exact 明天见 / Míngtiān jiàn / See you tomorrow; inherited generated WAV SHA7416935486f5ed785cb5f516758553c215d63a07380798c3826f20912dab4cbe verified. Actual frontend ming2 tian1 jian4, no sandhi conflict.",
+    "semantic_review": "Last-bus departure prompts a meaningful farewell; friends choose tomorrow19:00 for their unfinished game. Opening, teaching card, final consequence, Hanzi, pinyin, English narration/caption agree.",
+    "subjective_listening_performed": false,
+    "visual_review": "Actual exported opening/teaching/final takeaway/outro panels inspected, readable normal Latin typography and CJK; complete20second lesson before promo.",
+    "final_full_decode": "PASS",
+    "lesson_duration_seconds": 20,
+    "final_duration_seconds": 22,
+    "dimensions": "1080x1920",
+    "frame_rate": "30/1",
+    "frame_count": 660,
+    "outro": {
+      "library_file_id": "libfile_aaaff9e4b6448191988617cf69edc91f",
+      "file_id": "file_00000000ec608211a14cc7bc4223e601",
+      "source_sha256": "fd8862724b6aef27c88b3c15488f0521cf3b643d34a40334d90b71ad2cc71f44",
+      "source_hash_and_full_decode_verified": true,
+      "last_60_decoded_frames_pixel_identical": true,
+      "append_count": 1,
+      "no_old_static_or_double_outro": true,
+      "text": "Hanzi on Screen / HSK1–3 / FREE FOREVER / hanziscreen.com",
+      "audio": "No embedded audio. Upstream QA confirms silent final2second tail."
+    },
+    "no_rerender_or_append": true,
+    "identical_upstream_final_master_used": true,
+    "ai_disclosure": "AI-generated Buffer switch enabled and synthetic narration disclosed; real owner app demonstration identified."
+  },
+  "provider_preflight": {
+    "youtube": "Exact signed-in channel verified. Current latest Short Lunch Public; no Tomorrow public/private/scheduled/processing duplicate observed. Existing empty Upload dialog had no file/progress and was closed without submission.",
+    "buffer": "Queue/Sent/Failed reconciled once. Last successful routine Buffer Short Dec1 18:02; today's Report reservation and tomorrow's Tomorrow preserved; no automatic retries of old quota errors.",
+    "social_champ": "Exact Hanzi Failed none; Future none for Dec2–4; Pending none. No long created/rescheduled on off-day."
+  },
+  "coverage": {
+    "next24h": {
+      "scheduled": 1,
+      "required": 1
+    },
+    "next48h": {
+      "scheduled": 2,
+      "required": 3
+    },
+    "next72h": {
+      "scheduled": 2,
+      "required": 4
+    }
+  },
+  "first_uncovered": "2026-12-04 10:00 WIB long, prep due Dec3 existing run",
+  "next_short_gap": "2026-12-04 18:00 WIB",
+  "protected": {
+    "buffer_bad_draft": "6b040f5c67b7fae799bc974b",
+    "old_public_for_owner_review": "-NcHReBrd8Q",
+    "old_quota_failures": [
+      "6afc264ebe53fda2e8f0153b",
+      "6afecb209c17d7da19652f01"
+    ],
+    "exact_error": "The daily posting limit for this channel has been reached!",
+    "unchanged": true
+  },
+  "notes": [
+    "Dec2 and Dec3 are intentional long off-days, not missed releases.",
+    "No 20:00 Short, no second master, no new task/run/purchase, no other brand/account operations.",
+    "Latest upstream16:55 source handoff read; Publer reservations are upstream evidence only and not counted as YouTube reservations.",
+    "No new analytics; weekly creative experiment last reviewed Nov30; no invented metrics/listening."
+  ]
+}
