@@ -351,8 +351,8 @@
   },
   "coverage": {
     "next24h": {
-      "scheduled": 3,
-      "required": 3
+      "scheduled": 2,
+      "required": 2
     },
     "next48h": {
       "scheduled": 3,
