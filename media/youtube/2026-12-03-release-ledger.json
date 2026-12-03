@@ -1,0 +1,382 @@
+{
+  "verified_wib": "2026-12-03 17:14 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "cadence": {
+    "short": "One daily18:00 WIB; no20:00 Short.",
+    "long": "3–5min10:00 everythreecalendar days anchoredNov19; nextDec4thenDec7.",
+    "work": "Existing one daily17:00 unchanged."
+  },
+  "slots": [
+    {
+      "target_wib": "2026-12-02 18:00",
+      "status": "PUBLISHED",
+      "actual_sent_wib": "2026-12-02 18:01",
+      "provider": "Buffer",
+      "provider_id": "6b0e9f86782ab8f3230a31f4",
+      "video_id": "cUEN8gH_pgc",
+      "permalink": "https://www.youtube.com/watch?v=cUEN8gH_pgc",
+      "source_sha256": "f109f5b05318aa65b285fea465bbaddffd1479797df9e77c4de73abc95c8e706",
+      "evidence": "Buffer Sent actual18:01, nativeStudio Public Dec2; actual public watch page verified title and exact channel."
+    },
+    {
+      "target_wib": "2026-12-03 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b0fee1681deeb42b73a14ce",
+      "source_sha256": "883656cc8016671801b3b0d61a86c42cb813d0308d52176a0efe8872482b28ba",
+      "protected": true,
+      "evidence": "Live exact-channel Queue scheduledDec3 6PM Asia/Jakarta. Kept historical2secondoutro unchanged; no retrofit."
+    },
+    {
+      "target_wib": "2026-12-04 10:00",
+      "provider_time": "2026-12-04 03:00 UTC",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Social Champ",
+      "provider_id": null,
+      "provider_id_limitation": "No stable reservation/videoID exposed by rendered queue or Edit button/card DOM. Not invented. Future queue exacttime/media/readback confirmed.",
+      "title": "Back at the Same Corner? Ask for Directions with 我迷路了",
+      "lesson_id": "hanzi-20261204-lost-long",
+      "source_sha256": "5948d554c28249c11b122dede890bea52b83921ce122c3b80199793e81d6c2b5",
+      "duration_seconds": 217.5,
+      "production_library_file_id": "libfile_8764ebbca800819181695f7db633b856",
+      "production_bundle_sha256": "465f67fb6172a7f13fccf730adb5d9efedbed1006114904785b6baccd07c8634",
+      "evidence": "One authenticated Schedule submission. Composer correctHanzi Video/Public/Education, EnglishSRT timed/Auto-syncoff, customthumbnailaccepted, Embeddable/NotifySubscribers, notKids; Future queue ScheduledforDec4 3AM workspaceUTC+00 confirmed after save. No native/public video claimed.",
+      "description_disclosure": "Licensed syntheticEnglish/MandarinKokoroXiaoyi narration disclosed. Obviousfictional2Dart, no realistic alteredevent."
+    },
+    {
+      "target_wib": "2026-12-04 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b113eb23cea8d89c005b2e6",
+      "automatic": true,
+      "title": "Back at the Same Corner — Say 我迷路了 in Mandarin #Shorts",
+      "lesson_id": "hanzi-20261204-lost",
+      "source_sha256": "0ef2cbe3dafa0d90d50faffa3e3fc3eb7bf039d20d38742bc5a02b0de91c79aa",
+      "lesson_only_sha256": "4c110e2fd09b7edd1a363bf05a00f90fdb3e6b2486a2f45688470aebbf9b47b6",
+      "master_library_file_id": "libfile_4835d57bdd5c8191a672bde3ddb6eda2",
+      "source_library_file_id": "libfile_233fce58901081919cb019627136dd5e",
+      "handoff_library_file_id": "libfile_0506725f8d448191b7681b47531b1c14",
+      "evidence": "One authenticated SchedulePost submission; exact saved Queue article data-post-id and Dec4 6PM Asia/Jakarta. Automatic/Short/Public/Education/AI-generated. Initial queue stale; one refresh verified saved job, no resubmission."
+    },
+    {
+      "target_wib": "2026-12-05 18:00",
+      "status": "UNCOVERED",
+      "blocker": "Next distinct approved upstream daily lesson due Dec4 16:00 handoff. Refill in existingDec4 17:00run; do notreuse Lost/Tomorrow/Report or requestsecondmaster."
+    },
+    {
+      "target_wib": "2026-12-07 10:00",
+      "status": "NOT_YET_PREPARED",
+      "blocker": "Prepare in existingDec6afternoonrun only, from finished owned relatedsource. Dec5/6intentional longoffdays."
+    }
+  ],
+  "short_qa": {
+    "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+    "target_wib": "2026-12-04 18:00",
+    "provider": "Buffer",
+    "provider_id": "6b113eb23cea8d89c005b2e6",
+    "status": "AUTO_SCHEDULED",
+    "lesson_id": "hanzi-20261204-lost",
+    "base_sha256": "4c110e2fd09b7edd1a363bf05a00f90fdb3e6b2486a2f45688470aebbf9b47b6",
+    "final_website_sha256": "0ef2cbe3dafa0d90d50faffa3e3fc3eb7bf039d20d38742bc5a02b0de91c79aa",
+    "outro_sha256": "fc42768978c64a2dd7c9d7e25a7655efefe69b630c4c7b1b72ead8a780817082",
+    "validator_exit_code": 0,
+    "validator_git_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "final_decode": "PASS",
+    "seconds": 24.5,
+    "frames": 735,
+    "outro_seconds": 4.5,
+    "outro_frames": 135,
+    "outro_psnr_db": 51.191581,
+    "append_count": 1,
+    "independent_review": "Actual final opening, lesson, full takeaway and website outro frames inspected. Exact approved outro source hash, format/decode and all135frame PSNR verified. WebsiteCTA, uncropped owner demonstration. No append/re-render by YouTube task.",
+    "voice": "Inherited Kokoro zf_xiaoyi speed1.0 zh-CN actual wo3 mi2 lu4 le5, WAV5e04f33646a1b2b1852701a790dba247f86bf9baba245a615f877164ac3e1554 verified against source.",
+    "subjective_listening_performed": false,
+    "rights": "Owned2D art/music and owner recorded app demo; licensedKokoro/fonts.",
+    "ai_disclosure": "Buffer AI-generated switch enabled, synthetic narration and owner app demonstration disclosed.",
+    "identical_tiktok_master": true,
+    "instagram_variant_used": false
+  },
+  "long_qa": {
+    "sha256": "5948d554c28249c11b122dede890bea52b83921ce122c3b80199793e81d6c2b5",
+    "duration": 217.5,
+    "full_decode": "PASS",
+    "dimensions": "1280x720",
+    "peak_dbfs": -1.1188095808029175,
+    "caption_cues": 80,
+    "caption_QA": "Every cue midpoint passes bounds/read-time guard; all dialogue pinyin/meaning matches gloss. Opening/mid/two-line/teaching/end previews inspected before export.",
+    "voice_scope": "Six actual Xiaoyi phrases, exact transcripts/PCM SHA, frontend tones and measured cues checked; no human/native acoustic listening claim.",
+    "semantic_consistency_verified": true,
+    "rights": "Original owner-controlled native2D art adapted from owned Lost source; licensed Kokoro model/am_michael/zf_xiaoyi and bundled fonts; no music/third-party footage.",
+    "ai_disclosure": "Licensed synthetic narration disclosed in description; Buffer Short AI-generated enabled.",
+    "template_version": "2026-11-30.1",
+    "template_commit": "8d49b2157fff9b379943c8fc5062b8ea2817c456",
+    "checks": [
+      {
+        "clip": "00-en",
+        "seconds": 8.117333333333333,
+        "peak": 0.677154541015625
+      },
+      {
+        "clip": "00-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "01-en",
+        "seconds": 12.181333333333333,
+        "peak": 0.58123779296875
+      },
+      {
+        "clip": "01-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "02-en",
+        "seconds": 5.866666666666666,
+        "peak": 0.8201904296875
+      },
+      {
+        "clip": "02-zh",
+        "seconds": 1.3293333333333333,
+        "peak": 0.613800048828125
+      },
+      {
+        "clip": "03-en",
+        "seconds": 4.48,
+        "peak": 0.85699462890625
+      },
+      {
+        "clip": "03-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "04-en",
+        "seconds": 6.9013333333333335,
+        "peak": 0.70458984375
+      },
+      {
+        "clip": "04-zh",
+        "seconds": 0.9453333333333334,
+        "peak": 0.5626220703125
+      },
+      {
+        "clip": "05-en",
+        "seconds": 7.882666666666666,
+        "peak": 0.91107177734375
+      },
+      {
+        "clip": "05-zh",
+        "seconds": 1.244,
+        "peak": 0.551055908203125
+      },
+      {
+        "clip": "06-en",
+        "seconds": 8.8,
+        "peak": 0.6461181640625
+      },
+      {
+        "clip": "06-zh",
+        "seconds": 1.5213333333333334,
+        "peak": 0.61029052734375
+      },
+      {
+        "clip": "07-en",
+        "seconds": 14.709333333333333,
+        "peak": 0.87261962890625
+      },
+      {
+        "clip": "07-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "08-en",
+        "seconds": 9.76,
+        "peak": 0.641937255859375
+      },
+      {
+        "clip": "08-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "09-en",
+        "seconds": 12.501333333333333,
+        "peak": 0.692291259765625
+      },
+      {
+        "clip": "09-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "10-en",
+        "seconds": 13.226666666666667,
+        "peak": 0.717041015625
+      },
+      {
+        "clip": "11-en",
+        "seconds": 5.504,
+        "peak": 0.83074951171875
+      },
+      {
+        "clip": "11-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "12-en",
+        "seconds": 2.656,
+        "peak": 0.76690673828125
+      },
+      {
+        "clip": "12-zh",
+        "seconds": 1.3293333333333333,
+        "peak": 0.613800048828125
+      },
+      {
+        "clip": "13-en",
+        "seconds": 1.8453333333333333,
+        "peak": 0.51251220703125
+      },
+      {
+        "clip": "13-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "14-en",
+        "seconds": 1.9093333333333333,
+        "peak": 0.48822021484375
+      },
+      {
+        "clip": "14-zh",
+        "seconds": 0.9453333333333334,
+        "peak": 0.5626220703125
+      },
+      {
+        "clip": "15-en",
+        "seconds": 2.208,
+        "peak": 0.6651611328125
+      },
+      {
+        "clip": "15-zh",
+        "seconds": 1.244,
+        "peak": 0.551055908203125
+      },
+      {
+        "clip": "16-en",
+        "seconds": 2.3786666666666667,
+        "peak": 0.634185791015625
+      },
+      {
+        "clip": "16-zh",
+        "seconds": 1.5213333333333334,
+        "peak": 0.61029052734375
+      },
+      {
+        "clip": "17-en",
+        "seconds": 13.493333333333334,
+        "peak": 0.653717041015625
+      },
+      {
+        "clip": "18-en",
+        "seconds": 11.050666666666666,
+        "peak": 0.678619384765625
+      },
+      {
+        "clip": "18-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "19-en",
+        "seconds": 3.7973333333333334,
+        "peak": 0.573577880859375
+      },
+      {
+        "clip": "19-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "20-en",
+        "seconds": 9.578666666666667,
+        "peak": 0.61932373046875
+      },
+      {
+        "clip": "20-zh",
+        "seconds": 1.2019583333333332,
+        "peak": 0.631134033203125
+      },
+      {
+        "clip": "21-en",
+        "seconds": 13.258666666666667,
+        "peak": 0.60516357421875
+      },
+      {
+        "clip": "21-zh",
+        "seconds": 1.3939583333333334,
+        "peak": 0.691009521484375
+      },
+      {
+        "clip": "22-en",
+        "seconds": 1.952,
+        "peak": 0.61749267578125
+      }
+    ],
+    "loudness": "Final AAC measured -16.9 LUFS integrated, true peak -1.1 dBTP, no clipping; see loudness_final.log. Audio-only normalization, video packets copied.",
+    "subjective_listening_performed": false,
+    "preview_and_export_frames_visually_reviewed": true,
+    "bounded_visual_repair": "Hide station behind trees before route is followed; remove redundant CTA heading over SHOP.",
+    "short_outro_appended": false,
+    "source_lesson_id": "hanzi-20261204-lost",
+    "source_lesson_sha256": "4c110e2fd09b7edd1a363bf05a00f90fdb3e6b2486a2f45688470aebbf9b47b6"
+  },
+  "production": {
+    "source": "Owned already-finished Dec3 Lost lesson, no speculativefutureIG dependency.",
+    "source_paths": "ProductionLibraryZIP long/prepare.py,art.py,narrate.py,build.py,long_template_v2.py,test_template.py,voice_asset_manifest.json,canonicalvoices,preview/exportstills,licenses/master/thumbnail/SRT/QA.",
+    "renderer_version": "2026-11-30.1",
+    "actual_changes": "Native1280x720 sceneart coverscanvas; reused ownerapproved lower-third compositor, separate featuredChinese card. Continuouspavement,nofooter. Actualbuild.py persistsaudio loudnessnormalization. Station hiddenbehindtreesuntilresolution; no Shortoutro onlong.",
+    "tts_library_file_id": "libfile_c1924b8a9af481918a7592aca922760b",
+    "resumption": "BundleRESUME is pre-upload PREPARED checkpoint; this newer ledger overrides it. Do NOTrerender/reupload scheduled completedmedia."
+  },
+  "provider_preflight": {
+    "youtube": "Exact signed-in channel verified; latestShort ReportPublic and longTaxiPublic, noLost scheduled/private/processing duplicateobserved.",
+    "buffer": "Queue/Sent/Failed once. Lastsuccessful routine BufferShorts Dec2 18:01 andDec1 18:02; one dailyreservation, no20:00, preserve oldquotaerrors. Spare2/rolling24 allowance absorbs minute-boundary overlap; no blindretry.",
+    "social_champ": "ExactHanzi Future/Pending/Failed initially emptyforrelevantdates; SentDec1Taxi matches nativePublic. Dec4Futurecreatedonceandreadbackconfirmed."
+  },
+  "coverage": {
+    "next24h": {
+      "scheduled": 3,
+      "required": 3
+    },
+    "next48h": {
+      "scheduled": 3,
+      "required": 3
+    },
+    "next72h": {
+      "scheduled": 3,
+      "required": 4
+    }
+  },
+  "first_uncovered": "2026-12-05 18:00 WIB Short, pending next daily source handoff",
+  "protected": {
+    "bad_buffer_draft": "6b040f5c67b7fae799bc974b",
+    "old_public_for_owner_review": "-NcHReBrd8Q",
+    "old_quota_failures": [
+      "6afc264ebe53fda2e8f0153b",
+      "6afecb209c17d7da19652f01"
+    ],
+    "exact_error": "The daily posting limit for this channel has been reached!",
+    "unchanged": true
+  },
+  "notes": [
+    "Dec3website4.5secondoutro instruction supersedes historical2s/all3hash policies for newDec4Short. TikTok/YTwebsitevariantidentical; IGdifferentvariantlegitimate. NoIGvariantuploaded toYT.",
+    "No newShort render/append, no secondShort, no newtask/run/purchase, no offscopepublisheraccess.",
+    "No fresh subjective/human/nativeacousticlistening claimed; exacttext/phonemes/actualPCM/cues andlanguage semantics checked. No inventedanalytics or newweeklyexperiment."
+  ]
+}
