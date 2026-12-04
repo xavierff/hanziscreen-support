@@ -1,0 +1,160 @@
+{
+  "verified_wib": "2026-12-04 17:06 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "cadence": {
+    "short": "ONE daily18:00 WIB, no20:00Short.",
+    "long": "3–5min10:00 every3calendar days anchoredNov19; nextDec7, prepareDec6.",
+    "work": "Existing daily17:00 unchanged."
+  },
+  "slots": [
+    {
+      "target_wib": "2026-12-03 18:00",
+      "status": "PUBLISHED",
+      "provider": "Buffer",
+      "provider_id": "6b0fee1681deeb42b73a14ce",
+      "actual_sent_wib": "2026-12-03 18:01",
+      "video_id": "lqXz0XdUNSk",
+      "permalink": "https://www.youtube.com/shorts/lqXz0XdUNSk",
+      "source_sha256": "883656cc8016671801b3b0d61a86c42cb813d0308d52176a0efe8872482b28ba",
+      "evidence": "Buffer Sentactual18:01 and nativeStudio PublicDec3; actual Shorts page exact@hanziscreen/title verified, AI label visible. Historical2soutro protected."
+    },
+    {
+      "target_wib": "2026-12-04 10:00",
+      "status": "PUBLISHED",
+      "provider": "Social Champ",
+      "provider_id": null,
+      "provider_id_limitation": "SC stable reservationID not exposed; actual native videoID now verified.",
+      "buffer_imported_post_id": "6b122d3a1d5886c0cbfd4f69",
+      "buffer_imported_not_quota": true,
+      "video_id": "rgfNKPYI_NU",
+      "permalink": "https://www.youtube.com/watch?v=rgfNKPYI_NU",
+      "source_sha256": "5948d554c28249c11b122dede890bea52b83921ce122c3b80199793e81d6c2b5",
+      "title": "Back at the Same Corner? Ask for Directions with 我迷路了",
+      "duration_seconds": 217.5,
+      "production_library_file_id": "libfile_8764ebbca800819181695f7db633b856",
+      "evidence": "SC Sent active showsDec4 03:00UTC, internalcardlabelScheduled retained but not relied on alone; nativeStudio PublicDec4 and actual publicwatchpage3:38rounded confirm publication. BufferSentimport10AM PublishedviaYoutube, notBufferShortquota. No reupload/render."
+    },
+    {
+      "target_wib": "2026-12-04 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b113eb23cea8d89c005b2e6",
+      "source_sha256": "0ef2cbe3dafa0d90d50faffa3e3fc3eb7bf039d20d38742bc5a02b0de91c79aa",
+      "protected": true,
+      "evidence": "LiveexactchannelQueuearticleDec4 6PM Asia/Jakarta; unchanged."
+    },
+    {
+      "target_wib": "2026-12-05 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b129081bb4e1abad2604309",
+      "automatic": true,
+      "title": "Stop the Sugar Scoop — Say 不要放糖 in Mandarin #Shorts",
+      "lesson_id": "hanzi-20261205-no-sugar",
+      "source_sha256": "06fc22279f3ab9b02e71f838cf6687204cb58480c8de48988d8564961a35f1b7",
+      "base_sha256": "34251936848caf35b0214935089bb1d21a3bdf9b114708d3f709bb9588e44e5b",
+      "master_library_file_id": "libfile_f2102768a3a08191bf985fbf5773b764",
+      "source_library_file_id": "libfile_4386b98eb7788191ac9b16823e515044",
+      "handoff_library_file_id": "libfile_a8574fbf5a9081918e2da95439823fef",
+      "evidence": "One authenticated SchedulePost submission. Composer exactDec5 6PM Asia/Jakarta, Hanzi/Short/Public/Education/Automatic/AI-generated. SavedQueuearticledata-post-id/date verified afterone UIrefresh; noresubmission."
+    },
+    {
+      "target_wib": "2026-12-06 18:00",
+      "status": "UNCOVERED",
+      "blocker": "Next distinct approved upstream daily website master expected Dec5 16:00. Refill inexistingDec5 17:00run; nosecondShort/render or recalledcopy."
+    },
+    {
+      "target_wib": "2026-12-07 10:00",
+      "status": "NOT_YET_PREPARED",
+      "blocker": "Prepareoneoriginal3–5minlesson inexistingDec6afternoonrunonly, usingfinishedownedrelatedsource; nooffdayrender. Dec5/6 intentional longoffdays."
+    }
+  ],
+  "qa": {
+    "validator_git_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "validator_exit_code": 0,
+    "source_zip_sha256": "ec7cd86ad448c827e2f07a3a0e99d4ddc19dac472f3e3953601e6627912e9b25",
+    "base_sha256": "34251936848caf35b0214935089bb1d21a3bdf9b114708d3f709bb9588e44e5b",
+    "final_website_sha256": "06fc22279f3ab9b02e71f838cf6687204cb58480c8de48988d8564961a35f1b7",
+    "instagram_variant_sha256": "611a2e9e0ca32203fb5f0c9db922eb004794cb6efddc7f0bd358420dfe32daef",
+    "canonical_lesson": {
+      "hanzi": "不要放糖。",
+      "pinyin": "Bú yào fàng táng.",
+      "english": "No sugar, please."
+    },
+    "semantic_review": "不要放糖 explicitly requests no added sugar. Intro sugar scoop approaches coffee before order; customer stops pour, jar closes and plain coffee remains. Hanzi/pinyin/English script, narrationrecord andprovider caption agree. No sugar-free-healthclaim.",
+    "voice": {
+      "voice_id": "zf_xiaoyi",
+      "speed": 1,
+      "locale": "zh-CN",
+      "mandarin_wav_sha256": "871b97ce6df3a654983d45e791b1b9ad6ceb15dd7f0de318a6d9fd22d5039185",
+      "actual_frontend": [
+        "bu2",
+        "yao4",
+        "fang4",
+        "tang2"
+      ],
+      "review": "bu second-tone sandhi before fourth-tone yao matches displayed Bú. All inherited Mandarin and English WAV hashes/canonical narration texts checked. Per-phrase source evidence read.",
+      "subjective_listening_performed": false
+    },
+    "rights": "Original owned Pillow2D animation and music, license-cleared Kokoro/model/voices and fonts; exact owner-approved phone demonstration outros.",
+    "latin_typography": "DejaVu normal ASCIIapostrophe visible in I haven't ordered yet; CJKseparate. Opening/teaching/fulltakeaway/outro actualfinalframes reviewed.",
+    "final_full_decode": "PASS",
+    "final_seconds": 24.5,
+    "final_frames": 735,
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "outro": {
+      "source_sha256": "fc42768978c64a2dd7c9d7e25a7655efefe69b630c4c7b1b72ead8a780817082",
+      "source_hash_and_format_decode_verified": true,
+      "seconds": 4.5,
+      "frames": 135,
+      "append_count": 1,
+      "all135frames_psnr_db": 51.191581,
+      "silent_audio_tail_peak": 0,
+      "uncropped_fullscreen": true,
+      "cta": "Visit hanziscreen.com",
+      "no_old2s_or_double_outro": true
+    },
+    "identical_tiktok_website_bytes": true,
+    "instagram_variant_not_used": true,
+    "no_rerender_or_append": true,
+    "ai_disclosure": "BufferAI-generatedswitchenabled; descriptiondiscloses licensed synthetic narration and realownerrecordedappdemonstration."
+  },
+  "provider_preflight": {
+    "youtube": "Exactsigned-inHanzeichannel verified. Shorts latestTomorrowPublic and fullVideosLostPublic; noNoSugar private/scheduled/processing/publicduplicateobserved. ExistingemptyUploadfilechooserclosedwithoutfile/submission.",
+    "buffer": "Queue/Sent/Failed reconciledonce. LastsuccessfulroutineBufferShortsDec3 18:01 andDec2 18:01; long10AMnativeimportdoesnotcountBufferquota. TodayLostqueueprotected; newDec5oneShort only. HistoricalNov19/21errorsunchanged, no retry.",
+    "social_champ": "HanziFailednone, SentDec4Lostreadback, FutureemptyandPendingnone. No longexport/reschedule on offday."
+  },
+  "coverage": {
+    "cutoff_basis": "As of Dec4 17:06WIB; schedulednotpublic.",
+    "next24h": {
+      "scheduled": 1,
+      "required": 1
+    },
+    "next48h": {
+      "scheduled": 2,
+      "required": 2
+    },
+    "next72h": {
+      "scheduled": 2,
+      "required": 4
+    }
+  },
+  "first_uncovered": "2026-12-06 18:00 WIB Short, awaiting next approved upstream daily master",
+  "protected": {
+    "bad_buffer_draft": "6b040f5c67b7fae799bc974b",
+    "old_public_for_owner_review": "-NcHReBrd8Q",
+    "old_quota_failures": [
+      "6afc264ebe53fda2e8f0153b",
+      "6afecb209c17d7da19652f01"
+    ],
+    "exact_error": "The daily posting limit for this channel has been reached!",
+    "unchanged": true
+  },
+  "notes": [
+    "NewDec3outrooverrideenforced; websiteTikTok/YTmasteridentical, IGseparatehashlegitimate.",
+    "Heldinvaliddraft/publicownerreviewitemsuntouched. NoPublishNow,offscopepublisheraccess,extraWorkrun,newtask,paidservice,secondShortoroffdaylongproduction.",
+    "No newanalyticsorweeklycreativeexperiment; nohumanauditionclaim. UpstreamPublerstatusreadfromhandoffonly, notcountedasYouTubepublication."
+  ]
+}
