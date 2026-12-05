@@ -1,0 +1,152 @@
+{
+  "verified_wib": "2026-12-05 17:02 WIB",
+  "channel_id": "UCnTFHhzyCoiSaDSfdGKFx5g",
+  "account": "Hanzi on Screen",
+  "cadence": {
+    "short": "ONE daily18:00 WIB, no20:00Short.",
+    "long": "3–5min10:00 every3calendar days anchoredNov19; nextDec7prepareDec6.",
+    "work": "Existingdaily17:00unchanged."
+  },
+  "slots": [
+    {
+      "target_wib": "2026-12-04 18:00",
+      "status": "PUBLISHED",
+      "provider": "Buffer",
+      "provider_id": "6b113eb23cea8d89c005b2e6",
+      "actual_sent_wib": "2026-12-04 18:02",
+      "video_id": "bbINBL7bTu0",
+      "permalink": "https://www.youtube.com/shorts/bbINBL7bTu0",
+      "source_sha256": "0ef2cbe3dafa0d90d50faffa3e3fc3eb7bf039d20d38742bc5a02b0de91c79aa",
+      "evidence": "BufferSentactual18:02 andStudioPublicDec4; actualpublicShortspage exact@hanziscreen/title/AIlabelverified. No repost."
+    },
+    {
+      "target_wib": "2026-12-05 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b129081bb4e1abad2604309",
+      "source_sha256": "06fc22279f3ab9b02e71f838cf6687204cb58480c8de48988d8564961a35f1b7",
+      "protected": true,
+      "evidence": "LiveexactHanziQueuearticleDec5 6PM Asia/Jakarta; unchanged."
+    },
+    {
+      "target_wib": "2026-12-06 18:00",
+      "status": "AUTO_SCHEDULED",
+      "provider": "Buffer",
+      "provider_id": "6b13e11dd0392fbbfe50b5eb",
+      "automatic": true,
+      "title": "The Printer Ate My Page — Learn 我需要帮助 in Mandarin #Shorts",
+      "lesson_id": "hanzi-20261206-need-help",
+      "source_sha256": "5ebbba9d6383a1c2718d5214573f4baa77799ed29592be6222222c1f85764578",
+      "base_sha256": "a89a2c26a1b7a54ee7a29cb74035971f2fc8d1e0957c840124be7572603ba2a5",
+      "master_library_file_id": "libfile_bb6c77bfe638819188e76d97f2c84159",
+      "source_library_file_id": "libfile_7899b51374fc81918446c5a25f96cecc",
+      "handoff_library_file_id": "libfile_47be519beef88191b3005077c3268d8a",
+      "evidence": "ONEauthenticatedSchedulePostsubmission. ComposerDec6 6PMJakarta,exactHanzi,Automatic,Short,Public,Education,AIgenerated. SavedQueuearticledata-post-id/dateverifiedafteroneUIrefresh; noresubmission."
+    },
+    {
+      "target_wib": "2026-12-07 10:00",
+      "status": "NOT_YET_PREPARED",
+      "blocker": "Longproductiondue existingDec6afternoononly. Finished owned Help original/source/voice available as relatedcandidate. Restore priorrenderer/voicecache and produce substantive3–5minnative16:9lesson, QA/reserveonce; nooffdayrenderonDec5.",
+      "candidate_source_library_file_id": "libfile_7899b51374fc81918446c5a25f96cecc",
+      "candidate_source_sha256": "b205149019caa2b68c8fa434152ce9ce91554090d1a284dec86839471a55dffe",
+      "reusable_renderer": "media/youtube/template-v2/long_template_v2.py version2026-11-30.1",
+      "prior_production_bundle_library_file_id": "libfile_8764ebbca800819181695f7db633b856",
+      "tts_setup_library_file_id": "libfile_c1924b8a9af481918a7592aca922760b"
+    },
+    {
+      "target_wib": "2026-12-07 18:00",
+      "status": "UNCOVERED",
+      "blocker": "NextdistinctapprovedupstreammasterexpectedDec6 16:00 for existing17:00refill. No secondmasterorShortdemand."
+    }
+  ],
+  "qa": {
+    "validator_git_blob": "9c5f0d21c1766304571f60e9122720a6586bb775",
+    "validator_exit_code": 0,
+    "source_zip_sha256": "b205149019caa2b68c8fa434152ce9ce91554090d1a284dec86839471a55dffe",
+    "base_sha256": "a89a2c26a1b7a54ee7a29cb74035971f2fc8d1e0957c840124be7572603ba2a5",
+    "final_website_sha256": "5ebbba9d6383a1c2718d5214573f4baa77799ed29592be6222222c1f85764578",
+    "instagram_variant_sha256": "aa41dcaa56536652e22fda53f3f12f6c84b1849f1bec32f6d4e22416cead3208",
+    "canonical_lesson": {
+      "hanzi": "我需要帮助。",
+      "pinyin": "Wǒ xūyào bāngzhù.",
+      "english": "I need help."
+    },
+    "semantic_review": "Printerjam creates practical needforhelp. Request我需要帮助 / Wǒ xūyào bāngzhù / Ineedhelp agreeswithstuckpaper/request/colleaguehelps/printedpageresolution,provider captionandbothnarrationrecords. No staleIt'sokayfallback.",
+    "voice": {
+      "voice_id": "zf_xiaoyi",
+      "speed": 1,
+      "locale": "zh-CN",
+      "mandarin_wav_sha256": "ec429c6cc97d55e087d5b0df9fab0c50d90b77d884e756709aaf610ede4a74c1",
+      "actual_frontend": [
+        "wo3",
+        "xu1",
+        "yao4",
+        "bang1",
+        "zhu4"
+      ],
+      "review": "wo3xu1yao4bang1zhu4; exactcanonicaltext, tone/pinyin mapping, generatedPCMhashandtimedcue reviewed; inheritedfullsamplealignment0.9675198 verified inhandoff, notusedas semantic/listeningproof.",
+      "subjective_listening_performed": false
+    },
+    "rights": "Original owned Pillow2D animation and music, license-cleared Kokoro/model/voices and fonts; exact owner-approved phone demonstration outros.",
+    "latin_typography": "WholeDejaVuLatintext/separateCJK, normalproportions. Actualfinalopening/teaching/fulltakeaway/websiteoutroframesreviewed.",
+    "final_full_decode": "PASS",
+    "final_seconds": 24.5,
+    "final_frames": 735,
+    "dimensions": "1080x1920",
+    "fps": "30/1",
+    "narration_hashes_match_manifest": true,
+    "outro": {
+      "source_sha256": "fc42768978c64a2dd7c9d7e25a7655efefe69b630c4c7b1b72ead8a780817082",
+      "source_hash_format_decode_verified": true,
+      "seconds": 4.5,
+      "frames": 135,
+      "append_count": 1,
+      "all135frames_psnr_db": 51.191581,
+      "silent_tail_peak": 0,
+      "uncropped_fullscreen": true,
+      "cta": "Visit hanziscreen.com",
+      "no_old2s_or_double_outro": true
+    },
+    "identical_tiktok_website_bytes": true,
+    "instagram_variant_not_used": true,
+    "no_rerender_or_append": true,
+    "ai_disclosure": "BufferAI-generatedswitchchecked; descriptionlicensed syntheticEnglish/Mandarinandrealownerrecordedappdemodisclosed."
+  },
+  "provider_preflight": {
+    "youtube": "Exactsigned-inHanzichannelverified. LatestShortLostPublic. NoHelpprivate/scheduled/processing/publicduplicateobserved incurrentdescendingcontentlist. EmptyUploadfilechooserclosedwithoutfileorsubmission.",
+    "buffer": "Queue/Sent/Failedoneboundedpreflight. LastsuccessfulroutineShortDec4 18:02; earlierDec3 18:01 knownfrompreviousledger. CurrentSugarqueueprotected. Nativeimportlong10AMdoesnotcountBufferShortquota. Twooldquotaerrorsremainuntouched,noRetryNow.",
+    "social_champ": "ExactHanziFailednone,Futureempty,Pendingnone. Dec5intentionaloffday, noexport/reschedule. Dec4longPublicrgfNKPYI_NU alreadyverifiedpriorrun,notreuploaded."
+  },
+  "coverage": {
+    "cutoff_basis": "Dec5 17:02WIB; futurequeueisschedulednotpublic.",
+    "next24h": {
+      "scheduled": 1,
+      "required": 1
+    },
+    "next48h": {
+      "scheduled": 2,
+      "required": 3
+    },
+    "next72h": {
+      "scheduled": 2,
+      "required": 4
+    }
+  },
+  "first_uncovered": "2026-12-07 10:00 WIB long; productiondueDec6 existing17:00run",
+  "next_short_gap": "2026-12-07 18:00 WIB",
+  "protected": {
+    "bad_buffer_draft": "6b040f5c67b7fae799bc974b",
+    "old_public_for_owner_review": "-NcHReBrd8Q",
+    "old_quota_failures": [
+      "6afc264ebe53fda2e8f0153b",
+      "6afecb209c17d7da19652f01"
+    ],
+    "exact_error": "The daily posting limit for this channel has been reached!",
+    "unchanged": true
+  },
+  "notes": [
+    "Upstream16:05handoffreportedPublerstatuspageissuebutsourcequalitypassed. ThisYTtasksuccessisindependentofPubler, not aclaimIG/TTposted. NoPublerbrowseraccessorothertaskdispatch.",
+    "No humanacousticlisteningornewanalyticsclaimed. Nooffdaylongrender,secondShort,paidservice,newtaskoradditionalrun.",
+    "CompletedMP4/sourcealreadydurableinLibrary; realnewproviderIDandcurrentproofpersistedinthisGitHubledger. Historicalheldbaditemsunchanged."
+  ]
+}
